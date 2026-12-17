@@ -3525,6 +3525,17 @@
     "British Airways"
    ],
    "price_level": "low"
+  },
+  {
+   "fecha_consulta": "2026-12-17",
+   "origen": "EZE",
+   "fecha_vuelo": "2027-05-09",
+   "precio": 888,
+   "aerolineas": [
+    "KLM",
+    "LATAM"
+   ],
+   "price_level": "typical"
   }
  ],
  "alertas": {
