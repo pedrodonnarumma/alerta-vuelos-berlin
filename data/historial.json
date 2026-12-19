@@ -3610,6 +3610,78 @@
     "British Airways"
    ],
    "price_level": null
+  },
+  {
+   "fecha_consulta": "2026-12-19",
+   "origen": "EZE",
+   "fecha_vuelo": "2027-04-06",
+   "precio": 782,
+   "aerolineas": [
+    "KLM",
+    "LATAM"
+   ],
+   "price_level": "typical"
+  },
+  {
+   "fecha_consulta": "2026-12-19",
+   "origen": "SCL",
+   "fecha_vuelo": "2027-04-14",
+   "precio": 709,
+   "aerolineas": [
+    "British Airways"
+   ],
+   "price_level": "low"
+  },
+  {
+   "fecha_consulta": "2026-12-19",
+   "origen": "EZE",
+   "fecha_vuelo": "2027-04-23",
+   "precio": 873,
+   "aerolineas": [
+    "KLM"
+   ],
+   "price_level": "typical"
+  },
+  {
+   "fecha_consulta": "2026-12-19",
+   "origen": "SCL",
+   "fecha_vuelo": "2027-05-01",
+   "precio": 702,
+   "aerolineas": [
+    "LEVEL",
+    "Vueling"
+   ],
+   "price_level": "low"
+  },
+  {
+   "fecha_consulta": "2026-12-19",
+   "origen": "EZE",
+   "fecha_vuelo": "2027-05-10",
+   "precio": 771,
+   "aerolineas": [
+    "Air France"
+   ],
+   "price_level": null
+  },
+  {
+   "fecha_consulta": "2026-12-19",
+   "origen": "SCL",
+   "fecha_vuelo": "2027-05-18",
+   "precio": 709,
+   "aerolineas": [
+    "British Airways"
+   ],
+   "price_level": "low"
+  },
+  {
+   "fecha_consulta": "2026-12-19",
+   "origen": "EZE",
+   "fecha_vuelo": "2027-05-27",
+   "precio": 862,
+   "aerolineas": [
+    "KLM"
+   ],
+   "price_level": null
   }
  ],
  "alertas": {
@@ -3631,6 +3703,10 @@
   "EZE|2027-04-30": 778,
   "EZE|2027-04-14": 782,
   "EZE|2027-05-01": 870,
-  "EZE|2027-05-18": 856
+  "EZE|2027-05-18": 856,
+  "EZE|2027-04-06": 782,
+  "EZE|2027-04-23": 873,
+  "EZE|2027-05-10": 771,
+  "EZE|2027-05-27": 862
  }
 }
